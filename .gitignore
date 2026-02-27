@@ -1,0 +1,13 @@
+# 编译产物
+dist/
+build/
+__pycache__/
+*.pyc
+*.pyo
+*.spec.bak
+
+# 配置文件（用户本地）
+config.json
+
+# 下载的临时文件
+*.zip

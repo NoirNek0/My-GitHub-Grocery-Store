@@ -1,0 +1,5 @@
+PyQt6>=6.5.0
+pygame>=2.5.0
+keyboard>=0.13.5
+pycaw>=20240210
+comtypes>=1.4.1
